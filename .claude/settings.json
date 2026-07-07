@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Read(//tmp/**)",
+      "Bash(cd \"d:\\\\ubion_edu_agent_ver2\" && rm -f doc_content.txt doc_content_utf8.txt)",
+      "Bash(mkdir -p \"d:\\\\ubion_edu_agent_ver2\\\\.claude\\\\skills\\\\learning-objectives\" \\\\ *)",
+      "Edit(/.claude/skills/learning-objectives/**)",
+      "Edit(/.claude/skills/syllabus/**)",
+      "Edit(/.claude/skills/lesson-script/**)",
+      "Edit(/.claude/skills/lecture-content/**)",
+      "Edit(/.claude/skills/tool-mapping/**)",
+      "Edit(/.claude/skills/rubric-design/**)",
+      "Edit(/.claude/skills/assessment-design/**)",
+      "WebSearch",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git config *)",
+      "Bash(git branch *)"
+    ],
+    "additionalDirectories": [
+      "d:\\ubion_edu_agent_ver2",
+      "d:\\ubion_edu_agent_ver2\\.claude\\skills"
+    ]
+  }
+}
